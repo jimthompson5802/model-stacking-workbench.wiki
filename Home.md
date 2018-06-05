@@ -4,6 +4,6 @@
 ## Overview
 Python framework to facilitate developing a stacked model for [Kaggle competitions](https://www.kaggle.com).  
 
-This page describes available features in the framework.
+This [page](https://github.com/jimthompson5802/model-stacking-framework/wiki/Features) describes available features in the framework.
 
 ## [Roadmap](https://github.com/jimthompson5802/model-stacking-framework/wiki/Roadmap)
