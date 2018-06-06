@@ -17,4 +17,5 @@ The framework assumes the following directory structure:
 
 Suggested naming convention for su,bdirectories in **data** and **models**
 **data**: LxFSy where x indicates stacking level, e.g., 0, 1,....  y numeric character(s) to make unique within a level.
+
 **models**: Lxzy, where x indicates stacking level e.g., 0, 1, ...., z model algorithm, e.g., RF, NN, LR, and y numeric character(s) to make within the level.
