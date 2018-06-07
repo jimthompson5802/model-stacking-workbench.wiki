@@ -6,3 +6,4 @@
 - [ ] Add Boruta feature importance analysis to eda.
 - [ ] Add support for non-sklearn models that do not follow sklearn object structure: xgboost, tensorflow, home-grown.
 - [ ] Add support for time series data in k-fold cv processing
+- [ ] Add feature for hyper-parameter tuning of models
