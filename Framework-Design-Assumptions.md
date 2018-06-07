@@ -20,6 +20,8 @@ Suggested naming convention for subdirectories in **data** and **models**
 
 **data** directory: 
 
-* KFS<id>: subdirectory containing features created from the original Kaggle data set.  <id> is a short character string to identify the feature set.  Feature set is composed of both train.csv and test.csv
+* KFS\<id\>: sub-directory containing features created from the original Kaggle data set.  \<id\> is a short character string to identify the feature set.  The created feature set is saved as train.csv and test.csv.  Example KFS01
+* ML\<level\>\<algo\>\<id\>: sub-directory containing predictions from a model, here \<level\> indicates model stacking level e.g., 0, 1, ...., \<algo\> character string indicating model algorithm, e.g., RF, NN, XGB, LR, and \<id\> character string to uniquely identify the model. This will coincide with a model in the **models** directory.  The predictions are saved as train.csv and test.csv for later levels in the model stack. Examples: ML0RF01, MLNN03
+* L<level>FS<id>:  sub-directory containing features, i.e., train.csv and test.csv) to be used for training a model at stacking level \<level\>.  \<id\> is character string to uniquely identify this feature set.
 
-**models**: Lxzy, where x indicates stacking level e.g., 0, 1, ...., z model algorithm, e.g., RF, NN, XGB, LR, and y numeric character(s) to make within the level.
+**models**: L\<level\>\<algo\>\<id\>, where \<level\> indicates stacking level e.g., 0, 1, ...., \<algo\> character string indicating model algorithm, e.g., RF, NN, XGB, LR, and \<id\> character string to uniquely identify the model.  Examples: L0RF01, L1NN03
