@@ -18,12 +18,8 @@ The framework assumes the following directory structure:
 
 Suggested naming convention for subdirectories in **data** and **models**
 
-**data**: 
-|Header|Header2|
-|------|-------|
-| adb | cdef|
-| xyz|123
+**data** directory: 
 
-* KFS<id>:  where x indicates stacking level, e.g., 0, 1,....  y numeric character(s) to make unique within a level.
+* KFS<id>: subdirectory containing features created from the original Kaggle data set.  <id> is a short character string to identify the feature set.  Feature set is composed of both train.csv and test.csv
 
 **models**: Lxzy, where x indicates stacking level e.g., 0, 1, ...., z model algorithm, e.g., RF, NN, XGB, LR, and y numeric character(s) to make within the level.
