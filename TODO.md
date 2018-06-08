@@ -1,4 +1,5 @@
 ## Priority
+- [ ] Create baseline feature generation (KFSBSLN) from raw Kaggle data sets.  1) include all numerics, 2) for categorical variables one-hot encode top ten frequent levels, create "Other" for those with more than 10 values, 3) numeric missing values use median, 4) specify "missing" for missing categorical, 5) provide list of variables to exclude subset of variables.
 - [ ] Refactor createKaggleSubmission to create separate method createTestPredictions() and modify createKaggleSubmission to use output of createTestPredictions.
 - [ ] Change valid values of test_prediction_method from Type1, Type2 to 'all_data_model', 'k-fold_averaging_model', respectively.
 - [ ] add test_prediction_method to CONFIG, allow for override for specific model training. (dependent on valid value change to test_prediction_method
@@ -9,7 +10,6 @@
 - [ ] Provide Regression example (dependent on directories specification in config.yml)
 - [ ] Feature to capture user specified comments when instantiating ModelTrainer object.  This will impact Model performance tracker data set.  Add test_data_method to performance tracker data set.
 - [ ] Add test_prediction_method value to ModelTrainer start processing message.
-- [ ] Create baseline feature generation (KFSBSLN) from raw Kaggle data sets.  1) include all numerics, 2) for categorical variables one-hot encode top ten frequent levels, create "Other" for those with more than 10 values, 3) numeric missing values use median, 4) specify "missing" for missing categorical, 5) provide list of variables to exclude subset of variables.
 - [ ] Add Boruta feature importance analysis to eda.
 - [ ] Add support for non-sklearn model: xgboost
 - [ ] Add support for non-sklearn model: tensorflow
