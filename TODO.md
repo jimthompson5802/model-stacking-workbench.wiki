@@ -16,6 +16,7 @@
 - [ ] Add support for non-sklearn model: ligthgbm
 - [ ] Add support for time series data in k-fold cv processing
 - [ ] Add feature for hyper-parameter tuning of models
+- [ ] Add support for sparse matrix data structures
 
 ## Completed
 - [x] Add Level 2 sample model
