@@ -4,6 +4,8 @@
 - [x] Implement revised directory naming convention for data and models directories. 
 - [ ] Create baseline feature generation (KFSBSLN) from raw Kaggle data sets.  1) include all numerics, 2) for categorical variables one-hot encode top ten frequent levels, create "Other" for those with more than 10 values, 3) numeric missing values use median, 4) specify "missing" for missing categorical, 5) provide list of variables to exclude subset of variables.
 - [ ] Add Boruta feature importance analysis to eda.
-- [ ] Add support for non-sklearn models that do not follow sklearn object structure: xgboost, tensorflow, home-grown.
+- [ ] Add support for non-sklearn model: xgboost
+- [ ] Add support for non-sklearn model: tensorflow
+- [ ] Add support for non-sklearn model: ligthgbm
 - [ ] Add support for time series data in k-fold cv processing
 - [ ] Add feature for hyper-parameter tuning of models
