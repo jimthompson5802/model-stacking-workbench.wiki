@@ -1,4 +1,4 @@
-- [ ] Add Level 2 sample model
+- [x] Add Level 2 sample model
 - [ ] Implement model feature generation for test data set by averaging models used during K-fold CV processing.  Term this "Type2".  "Type1" is current approach of retraining single model on all training.
 - [ ] Feature to capture user specified comments when instantiating ModelTrainer object.  This will impact Model performance tracker data set.
 - [ ] Implement revised directory naming convention for data and models directories. 
