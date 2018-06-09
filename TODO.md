@@ -1,5 +1,4 @@
 ## Priority
-- [ ] Rectreat KFS03 to match KFSBSLN Feature Set
 - [ ] Add run_all script to rebuild entire model stack
 - [ ] Add blending function, methods: simple_average, simple_geometric_mean
 
@@ -28,6 +27,7 @@
 - [x] add test_prediction_method to CONFIG, allow for override for specific model training. (dependent on valid value change to test_prediction_method
 - [x] Add test_prediction_method value to ModelTrainer start processing message.
 - [x] Add sample logistic regression at Level 0
+- [x] Recreate KFS03 to match KFSBSLN Feature Set
 
 ## On Hold
 - [ ] Feature to capture user specified comments when instantiating ModelTrainer object.  This will impact Model performance tracker data set.  Add test_data_method to performance tracker data set.
