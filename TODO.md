@@ -1,4 +1,5 @@
 ## Priority
+- [ ] Rectreat KFS03 to match KFSBSLN Feature Set
 - [ ] Add run_all script to rebuild entire model stack
 - [ ] Add blending function, methods: simple_average, simple_geometric_mean
 
