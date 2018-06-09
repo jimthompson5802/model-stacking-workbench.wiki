@@ -1,6 +1,4 @@
 ## Priority
-- [ ] Refactor createKaggleSubmission to create separate method createTestPredictions() and modify createKaggleSubmission to use output of createTestPredictions.
-- [ ] Change valid values of test_prediction_method from Type1, Type2 to 'all_data_model', 'k-fold_averaging_model', respectively.
 - [ ] add test_prediction_method to CONFIG, allow for override for specific model training. (dependent on valid value change to test_prediction_method
 - [ ] Add blending function, methods: simple_average, weighted_average, simple_geometric_mean, weighted_geometric_mean
 
@@ -22,4 +20,5 @@
 - [x] Implement model feature generation for test data set by averaging models used during K-fold CV processing.  Term this "Type2".  "Type1" is current approach of retraining single model on all training.
 - [x] Implement revised directory naming convention for data and models directories. 
 - [x] Create baseline feature generation (KFSBSLN) from raw Kaggle data sets.  1) include all numerics, 2) for categorical variables one-hot encode top ten frequent levels, create "Other" for those with more than 10 values, 3) numeric missing values use median, 4) specify "missing" for missing categorical, 5) provide list of variables to exclude subset of variables.
-
+- [x] Refactor createKaggleSubmission to create separate method createTestPredictions() and modify createKaggleSubmission to use output of createTestPredictions.
+- [x] Change valid values of test_prediction_method from Type1, Type2 to 'all_data_model', 'k-fold_averaging_model', respectively.
