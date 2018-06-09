@@ -1,3 +1,4 @@
+## Storage Layout
 The framework assumes the following directory structure:
 
     <ROOT DIRECTORY>
@@ -24,3 +25,7 @@ Naming convention used for sub-directories in **data** and **models**
 |   |ML\<level\>\<algo\>\<id\>: sub-directory containing predictions from a model, here \<level\> indicates model stacking level e.g., 0, 1, ...., \<algo\> character string indicating model algorithm, e.g., RF, NN, XGB, LR, and \<id\> character string to uniquely identify the model. This will coincide with a model in the **models** directory.  The predictions are saved as train.csv and test.csv for later levels in the model stack. Examples: ML0RF01, MLNN03|
 |    |L\<level\>FS\<id\>:  sub-directory containing features, i.e., train.csv and test.csv) to be used for training a model at stacking level \<level\>, 1,2,....  \<id\> is character string to uniquely identify this feature set. Example: L1FS01|
 |**models**|One sub-directory for each model.  Naming convention for the sub-directory is as follows:  L\<level\>\<algo\>\<id\>, where \<level\> indicates stacking level e.g., 0, 1, ...., \<algo\> character string indicating model algorithm, e.g., RF, NN, XGB, LR, and \<id\> character string to uniquely identify the model.  Examples: L0RF01, L1NN03|
+
+## Terminology
+
+_Feature Set_ refers to the combination of training and test data.  Current implementation has training data and test data housed as csv files, i.e., train.csv and test.csv, respectively.
