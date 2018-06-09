@@ -14,6 +14,7 @@
 - [ ] Add feature for hyper-parameter tuning of models
 - [ ] Add support for sparse matrix data structures
 - [ ] Add blending function, methods: weighted_average, weighted_geometric_mean
+- [ ] Add support for one-hot encoded target variable
 
 ## Completed
 - [x] Add Level 2 sample model
