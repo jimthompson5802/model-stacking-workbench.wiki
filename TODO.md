@@ -5,7 +5,6 @@
 - [ ] Add directories specification in config.yml: directories: data, models, results, munge
 - [ ] Provide Regression example (dependent on directories specification in config.yml)
 - [ ] Feature to capture user specified comments when instantiating ModelTrainer object.  This will impact Model performance tracker data set.  Add test_data_method to performance tracker data set.
-- [ ] Add test_prediction_method value to ModelTrainer start processing message.
 - [ ] Add Boruta feature importance analysis to eda.
 - [ ] Add support for non-sklearn model: xgboost
 - [ ] Add support for non-sklearn model: tensorflow
@@ -22,3 +21,4 @@
 - [x] Refactor createKaggleSubmission to create separate method createTestPredictions() and modify createKaggleSubmission to use output of createTestPredictions.
 - [x] Change valid values of test_prediction_method from Type1, Type2 to 'all_data_model', 'k-fold_averaging_model', respectively.
 - [x] add test_prediction_method to CONFIG, allow for override for specific model training. (dependent on valid value change to test_prediction_method
+- [x] Add test_prediction_method value to ModelTrainer start processing message.
