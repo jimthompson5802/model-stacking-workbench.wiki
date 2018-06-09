@@ -16,6 +16,7 @@
 - [ ] Add blending function, methods: weighted_average, weighted_geometric_mean
 - [ ] Add support for one-hot encoded target variable
 - [ ] Add capability to specify parallel execution for k-fold processing
+- [ ] Add option to save prior model results when training new model.  This includes ability to restore saved results if needed
 
 ## Completed
 - [x] Add Level 2 sample model
