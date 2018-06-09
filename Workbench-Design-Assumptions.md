@@ -29,3 +29,8 @@ Naming convention used for sub-directories in **data** and **models**
 ## Terminology
 
 _Feature Set_ refers to the combination of training and test data.  Current implementation has training data and test data housed as csv files, i.e., train.csv and test.csv, respectively.
+
+The following constraints apply to all train.csv and test.csv in all Feature Sets:
+
+* There are one or more columns that uniquely identify a row.  While possible to have a combination of columns, it is recommended that a single column be used as this identifier.  Ideally the values in this column are integer values.  For remainder of this discussion, we will call this column **ID**.
+* There is one column in train.csv that is the response variable.  For purposes of this discussion we will call this column **target**.
