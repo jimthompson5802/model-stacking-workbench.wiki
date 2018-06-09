@@ -1,6 +1,6 @@
 ## Priority
 - [ ] Add run_all script to rebuild entire model stack
-- [ ] Add blending function, methods: simple_average, weighted_average, simple_geometric_mean, weighted_geometric_mean
+- [ ] Add blending function, methods: simple_average, simple_geometric_mean
 
 ## Other
 - [ ] Add directories specification in config.yml: directories: data, models, results, munge
@@ -12,6 +12,7 @@
 - [ ] Add support for time series data in k-fold cv processing
 - [ ] Add feature for hyper-parameter tuning of models
 - [ ] Add support for sparse matrix data structures
+- [ ] Add blending function, methods: weighted_average, weighted_geometric_mean
 
 ## Completed
 - [x] Add Level 2 sample model
