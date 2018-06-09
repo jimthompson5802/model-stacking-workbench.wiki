@@ -26,7 +26,7 @@ Naming convention used for sub-directories in **data** and **models**
 |    |L\<level\>FS\<id\>:  sub-directory containing features, i.e., train.csv and test.csv) to be used for training a model at stacking level \<level\>, 1,2,....  \<id\> is character string to uniquely identify this feature set. Example: L1FS01|
 |**models**|One sub-directory for each model.  Naming convention for the sub-directory is as follows:  L\<level\>\<algo\>\<id\>, where \<level\> indicates stacking level e.g., 0, 1, ...., \<algo\> character string indicating model algorithm, e.g., RF, NN, XGB, LR, and \<id\> character string to uniquely identify the model.  Examples: L0RF01, L1NN03|
 
-## Terminology
+## Workbench Feature Sets: training.csv and test.csv
 
 _Feature Set_ refers to the combination of training and test data.  Current implementation has training data and test data housed as csv files, i.e., train.csv and test.csv, respectively.
 
@@ -34,3 +34,24 @@ The following constraints apply to all train.csv and test.csv in all Feature Set
 
 * There are one or more columns that uniquely identify a row.  While possible to have a combination of columns, it is recommended that a single column be used as this identifier.  Ideally the values in this column are integer values.  For remainder of this discussion, we will call this column **ID**.
 * There is one column in train.csv that is the response variable.  For purposes of this discussion we will call this column **target**.
+* The remaining variables in train.csv and test.csv are the explanatory (aka predictor) variables.  For a specific feature set, the number of predictor variables and their order must be identical between train.csv and test.csv.  The number and order of predictors may differ in different feature sets.
+* The number of rows and order of rows must be the same in all feature sets.
+
+The following illustrates these concepts
+### Feature Set A
+#### train.csv
+|ID|target|X_1|X_9|X_3|X_4|
+|---|-----|---|---|---|---|
+
+#### test.csv
+|ID|X_1|X_9|X_3|X_4|
+|---|---|---|---|---|
+
+### Feature Set B
+#### train.csv
+|ID|target|X_1|X_2|X_9|X_4|X_6|X_7|
+|---|-----|---|---|---|---|---|---|
+
+#### test.csv
+|ID|X_1|X_2|X_9|X_4|X_6|X_7|
+|---|---|---|---|---|---|---|
