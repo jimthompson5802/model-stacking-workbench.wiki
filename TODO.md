@@ -1,4 +1,5 @@
 ## Priority
+- [ ] Add run_all script to rebuild entire model stack
 - [ ] Add blending function, methods: simple_average, weighted_average, simple_geometric_mean, weighted_geometric_mean
 
 ## Other
