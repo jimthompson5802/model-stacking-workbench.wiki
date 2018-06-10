@@ -14,3 +14,4 @@ The following steps are recommended to use this workbench.
 ```
 ROOT_DIR: <ROOT_DIR>
 ```
+The remaining parameters are set for the PNB Paribas Cardif competition.
