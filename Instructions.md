@@ -13,6 +13,8 @@
 
 1. Run Python script **\<ROOT_DIR\>/build_model_stack.py**
 
+1. Examine model performance data in **\<ROOT_DIR\>/results/model_performance_data.csv**
+
 ### Adapt the workbench to another Kaggle competition.
 
 1. git clone this repo.  For discussion purposes, we will assume this will result in the following directory structure: **/home/userid/model-stacking-workbench**.  Your specific location will differ.  In the workbench documentation this is referred to as ROOT_DIR.  We will use \<ROOT_DIR\> in the remainder of the instructions.
