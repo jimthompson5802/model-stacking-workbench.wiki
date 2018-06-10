@@ -4,6 +4,7 @@
 ## Other
 - [ ] Add directories specification in config.yml: directories: data, models, results, munge
 - [ ] Provide Regression example (dependent on directories specification in config.yml)
+- [ ] Add support to compress Feature Sets (train.csv and test.csv)
 - [ ] Add Boruta feature importance analysis to eda.
 - [ ] Add support for non-sklearn model: xgboost
 - [ ] Add support for non-sklearn model: tensorflow
