@@ -82,11 +82,11 @@ This class provides a method to read in a feature set and return the feature set
 ### ModelTrainer
 This class provides methods to retrieve a feature set, perform k-fold cross validation to ass model performance and generate predictions that can be used as predictors for models in the next level of the stack and generate the Kaggle submission data set.  This class will produce the following output:
 * **\<ROOT_DIR\>/data/M\<model_id\>** contain predictions from the model.
-    * train.csv contains predictions generated from the input training data
-    * test.csv contains predictions generated from the input test data
+    * **train.csv** contains predictions generated from the input training data
+    * **test.csv** contains predictions generated from the input test data
 * **\<ROOT_DIR\>/data/models/\<model_id\>** contain these modeling artifacts
-    * \<model_id\>_model.pkl: pickled model
-    * \<model_id\>_submission.csv: correctly formatted Kaggle submission data set
+    * **\<model_id\>_model.pkl**: pickled model
+    * **\<model_id\>_submission.csv**: correctly formatted Kaggle submission data set
 
 ### ModelPerformanceTracker
 This will record performance metrics from model training and store the data in a csv file **\<ROOT_DIR\>/results/model_performance_data.csv**.  This data set can be used for analyzing results of the modeling work. Data fields in model_performance_data.csv:
