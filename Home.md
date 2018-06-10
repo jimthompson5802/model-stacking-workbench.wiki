@@ -1,5 +1,4 @@
-# Model Stacking Framework Wiki
-## **Work-in-Progress**
+# Model Stacking Workbench Wiki
 
 ## Overview
 Python framework to facilitate developing a stacked model for [Kaggle competitions](https://www.kaggle.com).  
