@@ -1,5 +1,4 @@
 ## Priority
-- [ ] Add run_all script to rebuild entire model stack
 - [ ] Add blending function, methods: simple_average, simple_geometric_mean
 
 ## Other
@@ -28,6 +27,7 @@
 - [x] Add test_prediction_method value to ModelTrainer start processing message.
 - [x] Add sample logistic regression at Level 0
 - [x] Recreate KFS03 to match KFSBSLN Feature Set
+- [x] Add run_all script to rebuild entire model stack
 
 ## On Hold
 - [ ] Feature to capture user specified comments when instantiating ModelTrainer object.  This will impact Model performance tracker data set.  Add test_data_method to performance tracker data set.
