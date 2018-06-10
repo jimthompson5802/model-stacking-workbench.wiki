@@ -42,4 +42,6 @@
 
 1. To make a submission to Kaggle, go to appropriate model sub-directory. The submission data set will be named **\<model_id\>_submission.csv**.
 
+1. If desired, you can keep track of your Kaggle Public Leaderboard score by manually editing the **\<ROOT_DIR\>/results/model_performance_data.csv** file.  There is a placeholder column located before the column containing the model hyper-parameters where you can manually enter the Public Leaderboard score.
+
 1. If desired, recode **\<ROOT_DIR\>/build_model_stack.py** to reflect model stack for this competition.
