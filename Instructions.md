@@ -6,7 +6,7 @@ The following steps are recommended to use this workbench.
 
 1. Create the following directory **\<ROOT_DIR\>/data/raw**.  
 
-1. Download training and test data sets for the PNB Paribas Cardif and place the unzipped train.csv and test.csv in to **\<ROOT_DIR\>/data/raw**.
+1. Download [training and test data sets for the PNB Paribas Cardif](https://www.kaggle.com/c/bnp-paribas-cardif-claims-management/data) and place the unzipped train.csv and test.csv in to **\<ROOT_DIR\>/data/raw**.
 
 1. Set current working directory to top level directory, i.e., **\<ROOT_DIR\>**.  
 
