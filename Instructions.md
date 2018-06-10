@@ -11,7 +11,6 @@ The following steps are recommended to use this workbench.
 1. Set current working directory to top level directory, i.e., **\<ROOT_DIR\>**.  
 
 1. Edit **\<ROOT_DIR\>/config.yml**.  Ensure parameter `ROOT_DIR` is set to **\<ROOT_DIR\>**, i.e., 
-```
-ROOT_DIR: <ROOT_DIR>
-```
-1. The remaining parameters are set for the PNB Paribas Cardif competition.
+`ROOT_DIR: <ROOT_DIR>`  The remaining parameters are set for the PNB Paribas Cardif competition.
+
+1. Run Python script **\<ROOT_DIR\>/build_model_stack.py**
