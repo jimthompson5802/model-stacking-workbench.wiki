@@ -22,7 +22,7 @@
 
 1. Not all directories required to use the workbench is present in the git repo.  The user must create the following directories:  **\<ROOT_DIR\>/data** to hold training and test data feature sets and **\<ROOT_DIR\>/results** for model performance tracking.
 
-1. Create the following directory **\<ROOT_DIR\>/data/raw**.  Download training and test data sets for Kaggle competition.  Create, as needed, train.csv and test.csv that conform to the design assumptions for _Feature Sets_ and place them into **\<ROOT_DIR\>/data/raw**.
+1. Create the following directory **\<ROOT_DIR\>/data/raw**.  Download training and test data sets for Kaggle competition.  Create, as needed, train.csv and test.csv that conform to the [design assumptions for _Feature Sets_](https://github.com/jimthompson5802/model-stacking-workbench/wiki/Workbench-Design-Assumptions) and place them into **\<ROOT_DIR\>/data/raw**.
 
 1. Once train.csv and test.csv are **\<ROOT_DIR\>/data/raw**, run the script **\<ROOT_DIR\>/munge/createCVFolds.py** to generate the k-fold specifications for this competition's train.csv.
 
