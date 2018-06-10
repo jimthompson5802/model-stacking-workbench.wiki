@@ -8,3 +8,5 @@ This [page](https://github.com/jimthompson5802/model-stacking-framework/wiki/Fea
 [Instructions](https://github.com/jimthompson5802/model-stacking-workbench/wiki/Instructions) for initial setup and build the demonstration model stack.
 
 The approach taken in this work was influenced by [these talks and postings](https://github.com/jimthompson5802/model-stacking-workbench/wiki/References).
+
+This [page]() delves into some of the technical details of the workbench.
