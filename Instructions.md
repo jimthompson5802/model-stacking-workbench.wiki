@@ -4,7 +4,7 @@
 
 1. Not all directories required to use the workbench is present in the git repo.  The user must create the following directories:  **\<ROOT_DIR\>/data** to hold training and test data feature sets and **\<ROOT_DIR\>/results** for model performance tracking.
 
-1. Create the following directory **\<ROOT_DIR\>/data/raw**.  Download [training and test data sets for the PNB Paribas Cardif](https://www.kaggle.com/c/bnp-paribas-cardif-claims-management/data) and place the unzipped train.csv and test.csv in to **\<ROOT_DIR\>/data/raw**.
+1. Create the following directory **\<ROOT_DIR\>/data/raw**.  Download [training and test data sets for the PNB Paribas Cardif](https://www.kaggle.com/c/bnp-paribas-cardif-claims-management/data) and place the unzipped train.csv and test.csv into **\<ROOT_DIR\>/data/raw**.
 
 1. Set current working directory to top level directory, i.e., **\<ROOT_DIR\>**.  
 
