@@ -55,3 +55,14 @@ The following illustrates these concepts
 #### test.csv
 |ID|X_1|X_2|X_9|X_4|X_6|X_7|
 |---|---|---|---|---|---|---|
+
+## Model Stacking Workbench Classes
+
+### FeatureGenerator
+This class provides a method to read in a feature set and return the feature set's training predictors (X_train), target variable (y_train) and test predictors (X_test) as pandas data frames. These can then be transformed into new feature set: X_train_new, y_train_new and X_test_new. 
+
+### ModelTrainer
+This class provides methods to retrieve a feature set, perform k-fold cross validation to ass model performance and generate predictions that can be used as predictors for models in the next level of the stack and generate the Kaggle submission data set.
+
+### ModelPerformanceTracker
+This will record performance metrics from model training and store the data in a csv file **\<ROOT_DIR\>/results/model_performance_data.csv**.  This data set can be used for analyzing results of the modeling work.
