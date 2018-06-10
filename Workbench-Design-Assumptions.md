@@ -83,4 +83,18 @@ This class provides a method to read in a feature set and return the feature set
 This class provides methods to retrieve a feature set, perform k-fold cross validation to ass model performance and generate predictions that can be used as predictors for models in the next level of the stack and generate the Kaggle submission data set.
 
 ### ModelPerformanceTracker
-This will record performance metrics from model training and store the data in a csv file **\<ROOT_DIR\>/results/model_performance_data.csv**.  This data set can be used for analyzing results of the modeling work.
+This will record performance metrics from model training and store the data in a csv file **\<ROOT_DIR\>/results/model_performance_data.csv**.  This data set can be used for analyzing results of the modeling work. Data fields in model_performance_data.csv:
+
+|Field|Description|
+|-----|------|
+|date_time|Date/time of the model training run. |
+|model_id|model identifier, value of the model_id parameter in the ModelTrainer object |
+|feature_set|identifier for the feature set used for training and generating Kaggle submissions, value of feature_set parameter in the ModelTrainer object | 
+|number_of_rows|number of rows in train.csv for the feature set|
+|number_of_columns|number of predictor columns in train.csv for the feature set|
+|training_time|run-time for trainModel() method in seconds|
+|cv_min_metric|minimum value of CV metric measured in K-fold processing|
+|cv_max_metric|maximum value of CV metric measured in K-fold processing |
+|cv_avg_metric|average value of the CV metrics over all folds |
+|public_leaderboard| Place holder column where user can manually enter Public Leaderboard score if desired|
+|model_params|value of model_params argument for ModelTrainer object |
