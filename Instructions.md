@@ -29,10 +29,11 @@
 1. Once train.csv and test.csv are **\<ROOT_DIR\>/data/raw**, run the script **\<ROOT_DIR\>/munge/createCVFolds.py** to generate the k-fold specifications for this competition's train.csv.
 
 1. Modify code in **\<ROOT_DIR\>/framework/model_stacking.py** as follows:
+    * See [instructions](https://github.com/jimthompson5802/model-stacking-workbench/wiki/Usage:-Kaggle-Competition-Code-Customization) for locating sections of code that must be adapted for a Kaggle competition.
     * Modify body of function `def calculateKaggleMetric(y=None,y_hat=None):` to calculate competition metric for the competition.
     * Modify body of  method `def createKaggleSubmission(self):` in the `ModelTrainer` class to create a competition submission data set.
 
-1. Code as required Python scripts that create desired _Feature Sets_.  Starter scripts can be found in **\<ROOT_DIR\>/munge**, e.g., **createLevel0Features.py**.  Keep in mind [design constraints for Feature Sets](https://github.com/jimthompson5802/model-stacking-workbench/wiki/Workbench-Design-Assumptions). Things that can be performed when creating feature sets:
+1. Code as required Python scripts that create desired _Feature Sets_.  Starter scripts can be found in **\<ROOT_DIR\>/munge**, e.g., **createLevel0Features.py**.  Keep in mind [design constraints for Feature Sets](https://github.com/jimthompson5802/model-stacking-workbench/wiki/Workbench-Design-Assumptions). See [instructions](https://github.com/jimthompson5802/model-stacking-workbench/wiki/Usage:-Kaggle-Competition-Code-Customization) for locating sections of code that must be adapted for a Kaggle competition. Things that can be performed when creating feature sets:
     * Missing value imputation
     * Transforming values, such as one-hot encoding categorical values, binning or standardizing values.
     * Eliminating non-informative columns
@@ -40,7 +41,7 @@
 
 1. Code as required Python scripts to perform model training for Level 0 in the model stack.  Sample scripts can be found in  **\<ROOT_DIR\>/models**.  The scripts are called **train_model.py** and are found sub-directories that start with the string **L0**.  Specify as needed the modeling algorithm and Kaggle Feature Sets as required.  Run **train_model.py**.
 
-1. Code as required Python scripts that create desired _Feature Sets_ for Level 1.  Starter scripts can be found in **\<ROOT_DIR\>/munge**, e.g., **createLevel1Features.py**.  Keep in mind [design constraints for Feature Sets](https://github.com/jimthompson5802/model-stacking-workbench/wiki/Workbench-Design-Assumptions). Things that can be performed when creating feature sets:
+1. Code as required Python scripts that create desired _Feature Sets_ for Level 1.  Starter scripts can be found in **\<ROOT_DIR\>/munge**, e.g., **createLevel1Features.py**.  Keep in mind [design constraints for Feature Sets](https://github.com/jimthompson5802/model-stacking-workbench/wiki/Workbench-Design-Assumptions). See [instructions](https://github.com/jimthompson5802/model-stacking-workbench/wiki/Usage:-Kaggle-Competition-Code-Customization) for locating sections of code that must be adapted for a Kaggle competition. Things that can be performed when creating feature sets:
     * Missing value imputation
     * Transforming values, such as one-hot encoding categorical values, binning or standardizing values.
     * Eliminating non-informative columns
