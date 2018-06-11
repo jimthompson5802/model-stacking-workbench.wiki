@@ -2,7 +2,7 @@
 
 ## Overview
 
-This [page](https://github.com/jimthompson5802/model-stacking-framework/wiki/Features) describes available features in the framework.
+[Release notes](https://github.com/jimthompson5802/model-stacking-workbench/releases) describe available features in the framework.
 
 [Instructions](https://github.com/jimthompson5802/model-stacking-workbench/wiki/Instructions:-Recreate-Demonstration) for initial setup and build the demonstration model stack.
 
