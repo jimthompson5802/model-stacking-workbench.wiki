@@ -6,6 +6,7 @@
 - [ ] Provide Regression example (dependent on directories specification in config.yml)
 - [ ] Add support to compress Feature Sets (train.csv and test.csv)
 - [ ] Add Boruta feature importance analysis to eda.
+- [ ] Refactor code to join train and test data frames using config ID_VARS instead of dataframe index values.
 - [ ] Add ability to save comments with Feature Set
 - [ ] Add support for non-sklearn model: xgboost
 - [ ] Add support for non-sklearn model: tensorflow
