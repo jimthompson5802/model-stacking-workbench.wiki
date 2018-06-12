@@ -19,6 +19,7 @@
 - [ ] Add capability to specify parallel execution for k-fold processing
 - [ ] Add option to save prior model results when training new model.  This includes ability to restore saved results if needed
 - [ ] Research feasibility of generating k-fold indices on the fly and custom to each model.
+- [ ] Add support to define and maintain multiple stack definitions.
 
 ## Completed
 - [x] Add Level 2 sample model
