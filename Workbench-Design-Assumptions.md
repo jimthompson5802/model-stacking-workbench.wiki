@@ -90,6 +90,8 @@ This class provides methods to retrieve a feature set, perform k-fold cross vali
     * **\<model_id\>_model.pkl**: pickled model
     * **\<model_id\>_submission.csv**: correctly formatted Kaggle submission data set
 
+For classification problems, all models will generate class probabilities for stacking purposes.  If the Kaggle competition requires a class label, the label should be determined in the createKaggleSubmission() method based on the predicted probabilities, i.e., select class label with the highest probability.
+
 ### ModelPerformanceTracker
 This will record performance metrics from model training and store the data in a csv file **\<ROOT_DIR\>/results/model_performance_data.csv**.  This data set can be used for analyzing results of the modeling work. Data fields in model_performance_data.csv:
 
