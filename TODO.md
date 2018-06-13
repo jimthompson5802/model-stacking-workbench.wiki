@@ -7,7 +7,6 @@
 - [ ] Add Boruta feature importance analysis to eda.
 - [ ] Refactor code to join train and test data frames using config ID_VARS instead of dataframe index values.
 - [ ] Add ability to save comments with Feature Set
-- [ ] Add support for non-sklearn model: xgboost
 - [ ] Add support for non-sklearn model: tensorflow
 - [ ] Add support for non-sklearn model: ligthgbm
 - [ ] Add support for time series data in k-fold cv processing
@@ -32,6 +31,7 @@
 - [x] Add sample logistic regression at Level 0
 - [x] Recreate KFS03 to match KFSBSLN Feature Set
 - [x] Add run_all script to rebuild entire model stack
+- [x] Add support for non-sklearn model: xgboost
 
 ## On Hold
 - [ ] Feature to capture user specified comments when instantiating ModelTrainer object.  This will impact Model performance tracker data set.  Add test_data_method to performance tracker data set.
