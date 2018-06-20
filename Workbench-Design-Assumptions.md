@@ -1,3 +1,9 @@
+## Workbench Model Stacking Approach
+* Support 2 or more levels in the model stack architecture
+* Allow sharing of feature sets among different models
+* Supporting incremental addition of feature sets or models to the stack
+* Minimize tedious work required to keep train and test data set structures intact
+
 ## Storage Layout
 The framework assumes the following directory structure:
 
