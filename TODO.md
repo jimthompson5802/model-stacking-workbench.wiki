@@ -1,12 +1,13 @@
 ## Priority
 - [ ] Add blending function, methods: simple_average, simple_geometric_mean
+- [ ] Add support to compress Feature Sets (train.csv and test.csv)
+- [ ] Add ability to save comments with Feature Set
+- [ ] Add directories specification in config.yml: directories: data, models, results, munge
+- [ ] Provide Regression example (dependent on directories specification in config.yml)
 
 ## Other
-- [ ] Provide Regression example (dependent on directories specification in config.yml)
-- [ ] Add support to compress Feature Sets (train.csv and test.csv)
 - [ ] Add Boruta feature importance analysis to eda.
 - [ ] Refactor code to join train and test data frames using config ID_VARS instead of dataframe index values.
-- [ ] Add ability to save comments with Feature Set
 - [ ] Add support for non-sklearn model: tensorflow
 - [ ] Add support for non-sklearn model: ligthgbm
 - [ ] Add support for time series data in k-fold cv processing
@@ -35,4 +36,3 @@
 
 ## On Hold
 - [ ] Feature to capture user specified comments when instantiating ModelTrainer object.  This will impact Model performance tracker data set.  Add test_data_method to performance tracker data set.
-- [ ] Add directories specification in config.yml: directories: data, models, results, munge
