@@ -3,6 +3,7 @@
 - [x] Add support to compress Feature Sets (train.csv and test.csv)
 - [x] Add ability to save comments with Feature Set
 - [x] Add directories specification in config.yml: directories: data, models, results, munge
+- [ ] Externalize user specified code to create Kaggle submission and calculate kaggle contest metric
 - [ ] Provide Regression example (dependent on directories specification in config.yml)
 
 ## Other
