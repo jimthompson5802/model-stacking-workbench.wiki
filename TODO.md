@@ -1,8 +1,8 @@
 ## Priority
 - [ ] Add blending function, methods: simple_average, simple_geometric_mean
-- [ ] Add support to compress Feature Sets (train.csv and test.csv)
-- [ ] Add ability to save comments with Feature Set
-- [ ] Add directories specification in config.yml: directories: data, models, results, munge
+- [x] Add support to compress Feature Sets (train.csv and test.csv)
+- [x] Add ability to save comments with Feature Set
+- [x] Add directories specification in config.yml: directories: data, models, results, munge
 - [ ] Provide Regression example (dependent on directories specification in config.yml)
 
 ## Other
