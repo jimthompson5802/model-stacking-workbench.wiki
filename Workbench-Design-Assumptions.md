@@ -4,6 +4,9 @@
 * Supporting incremental addition of feature sets or models to the stack
 * Minimize tedious work required to keep train and test data set structures intact
 
+## Run-time Environment
+* Modules assume current working directory is <ROOT_DIRECTORY>.  See below
+
 ## Storage Layout
 The framework assumes the following directory structure:
 
