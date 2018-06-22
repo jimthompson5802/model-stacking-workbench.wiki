@@ -4,7 +4,9 @@
 - [x] Add ability to save comments with Feature Set
 - [x] Add directories specification in config.yml: directories: data, models, results, munge
 - [x] Externalize user specified code to create Kaggle submission and calculate kaggle contest metric
-- [ ] Provide Regression example (dependent on directories specification in config.yml)
+- [x] Provide Regression example (dependent on directories specification in config.yml)
+- [ ] Add test cases for regression testing of workbench software
+- [ ] Remove restriction for hardcoded file name for config.yml file
 
 ## Other
 - [ ] Add Boruta feature importance analysis to eda.
