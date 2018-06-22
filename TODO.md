@@ -1,10 +1,5 @@
 ## Priority
 - [ ] Add blending function, methods: simple_average, simple_geometric_mean
-- [x] Add support to compress Feature Sets (train.csv and test.csv)
-- [x] Add ability to save comments with Feature Set
-- [x] Add directories specification in config.yml: directories: data, models, results, munge
-- [x] Externalize user specified code to create Kaggle submission and calculate kaggle contest metric
-- [x] Provide Regression example (dependent on directories specification in config.yml)
 - [ ] Add test cases for regression testing of workbench software
 - [ ] Remove restriction for hardcoded file name for config.yml file
 
@@ -36,6 +31,11 @@
 - [x] Recreate KFS03 to match KFSBSLN Feature Set
 - [x] Add run_all script to rebuild entire model stack
 - [x] Add support for non-sklearn model: xgboost
+- [x] Add support to compress Feature Sets (train.csv and test.csv)
+- [x] Add ability to save comments with Feature Set
+- [x] Add directories specification in config.yml: directories: data, models, results, munge
+- [x] Externalize user specified code to create Kaggle submission and calculate kaggle contest metric
+- [x] Provide Regression example (dependent on directories specification in config.yml)
 
 ## On Hold
 - [ ] Feature to capture user specified comments when instantiating ModelTrainer object.  This will impact Model performance tracker data set.  Add test_data_method to performance tracker data set.
