@@ -1,3 +1,5 @@
+## Legacy enhancement tracking-content migrated to Issues tracking
+
 ## Priority
 - [ ] Add blending function, methods: simple_average, simple_geometric_mean
 - [ ] Add test cases for regression testing of workbench software
