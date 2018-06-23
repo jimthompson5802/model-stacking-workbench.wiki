@@ -1,6 +1,6 @@
 ### The following steps will recreate the demonstration model.
 
-1. git clone this repo.  For discussion purposes, we will assume this will result in the following directory structure: **/home/userid/model-stacking-workbench**.  Your specific location will differ.  In the workbench documentation this is referred to as ROOT_DIR.  We will use \<ROOT_DIR\> in the remainder of the instructions
+1. Download git clone this repo.  For discussion purposes, we will assume this will result in the following directory structure: **/home/userid/model-stacking-workbench**.  Your specific location will differ.  In the workbench documentation this is referred to as ROOT_DIR.  We will use \<ROOT_DIR\> in the remainder of the instructions
 
 1. Not all directories required to use the workbench is present in the git repo.  The user must create the following directories:  **\<ROOT_DIR\>/clf_data** to hold training and test data feature sets and **\<ROOT_DIR\>/clf_results** for model performance tracking.
 
