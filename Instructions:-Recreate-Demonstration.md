@@ -13,7 +13,7 @@
 
 1. Set environment variable `MSW_CONFIG_FILE=config_clf.yml`
 
-1. Run Python script **\<ROOT_DIR\>/build_model_stack.py**
+1. Run Python script **\<ROOT_DIR\>/build_model_stack_clf.py**
 
-1. Examine model performance data in **\<ROOT_DIR\>/results/model_performance_data.csv**
+1. Examine model performance data in **\<ROOT_DIR\>/results_clf/model_performance_data.csv**
 
