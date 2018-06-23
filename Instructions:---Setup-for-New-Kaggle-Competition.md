@@ -18,17 +18,16 @@
   * **\<ROOT_DIR\>/data** to hold training and test data feature sets and 
   * **\<ROOT_DIR\>/results** for model performance tracking.
 
+- [ ] Modify code in **\<ROOT_DIR\>/reg_kaggle_user_functions.py**(regression) or **\<ROOT_DIR\>/clf_kaggle_user_functions.py**(classification) as follows:
+    * Modify body of function `def calculateKaggleMetric(y=None,y_hat=None):` to calculate competition metric for the competition.
+    * Modify body of function `def formatKaggleSubmission(self):` to create a competition submission data set.
+
 - [ ] Adapt the appropriate sample configuration files **config_reg.yml**(regression) or **config_clf.yml**(classification) to the specific Kaggle competition.  Ensure parameter `ROOT_DIR` is set to **\<ROOT_DIR\>**, i.e., 
 `ROOT_DIR: <ROOT_DIR>`  Adjust the [other parameters](https://github.com/jimthompson5802/model-stacking-workbench/wiki/Workbench-Design:---Configuration-File) as needed.  Either rename the modified configuration file to **config.yml** or set the environment variable `MSW_CONFIG_FILE` to the modified configuration file.
 
 - [ ] Create the following directory **\<ROOT_DIR\>/data/raw**.  Download training and test data sets for Kaggle competition.  Create, as needed, train.csv and test.csv that conform to the [design assumptions for _Feature Sets_](https://github.com/jimthompson5802/model-stacking-workbench/wiki/Workbench-Design-Assumptions) and place them into **\<ROOT_DIR\>/data/raw**.
 
 - [ ] Once train.csv and test.csv are **\<ROOT_DIR\>/data/raw**, run the script **\<ROOT_DIR\>/munge/createCVFolds.py** to generate the k-fold specifications for this competition's train.csv.
-
-- [ ] Modify code in **\<ROOT_DIR\>/framework/model_stacking.py** as follows:
-    * See [instructions](https://github.com/jimthompson5802/model-stacking-workbench/wiki/Usage:-Kaggle-Competition-Code-Customization) for locating sections of code that must be adapted for a Kaggle competition.
-    * Modify body of function `def calculateKaggleMetric(y=None,y_hat=None):` to calculate competition metric for the competition.
-    * Modify body of  method `def createKaggleSubmission(self):` in the `ModelTrainer` class to create a competition submission data set.
 
 - [ ] Code as required Python scripts that create desired _Feature Sets_.  Starter scripts can be found in **\<ROOT_DIR\>/munge**, e.g., **createLevel0Features.py**.  Keep in mind [design constraints for Feature Sets](https://github.com/jimthompson5802/model-stacking-workbench/wiki/Workbench-Design-Assumptions). See [instructions](https://github.com/jimthompson5802/model-stacking-workbench/wiki/Usage:-Kaggle-Competition-Code-Customization) for locating sections of code that must be adapted for a Kaggle competition. Things that can be performed when creating feature sets:
     * Missing value imputation
