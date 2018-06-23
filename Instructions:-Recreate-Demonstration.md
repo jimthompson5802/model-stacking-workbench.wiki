@@ -11,6 +11,8 @@
 1. Edit **\<ROOT_DIR\>/config_clf.yml**.  Ensure parameter `ROOT_DIR` is set to **\<ROOT_DIR\>**, i.e., 
 `ROOT_DIR: <ROOT_DIR>`  The remaining parameters are set for the PNB Paribas Cardif competition.
 
+1. Set environment variable `MSW_CONFIG_FILE=config_clf.yml`
+
 1. Run Python script **\<ROOT_DIR\>/build_model_stack.py**
 
 1. Examine model performance data in **\<ROOT_DIR\>/results/model_performance_data.csv**
