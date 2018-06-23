@@ -18,8 +18,8 @@
   * **\<ROOT_DIR\>/data** to hold training and test data feature sets and 
   * **\<ROOT_DIR\>/results** for model performance tracking.
 
-- [ ] Edit **\<ROOT_DIR\>/config.yml**.  Ensure parameter `ROOT_DIR` is set to **\<ROOT_DIR\>**, i.e., 
-`ROOT_DIR: <ROOT_DIR>`  Adjust the [other parameters](https://github.com/jimthompson5802/model-stacking-workbench/wiki/Workbench-Design:---Configuration-File) as needed.
+- [ ] Adapt the appropriate sample configuration files **config_reg.yml**(regression) or **config_clf.yml**(classification) to the specific Kaggle competition.  Ensure parameter `ROOT_DIR` is set to **\<ROOT_DIR\>**, i.e., 
+`ROOT_DIR: <ROOT_DIR>`  Adjust the [other parameters](https://github.com/jimthompson5802/model-stacking-workbench/wiki/Workbench-Design:---Configuration-File) as needed.  Either rename the modified configuration file to **config.yml** or set the environment variable `MSW_CONFIG_FILE` to the modified configuration file.
 
 - [ ] Create the following directory **\<ROOT_DIR\>/data/raw**.  Download training and test data sets for Kaggle competition.  Create, as needed, train.csv and test.csv that conform to the [design assumptions for _Feature Sets_](https://github.com/jimthompson5802/model-stacking-workbench/wiki/Workbench-Design-Assumptions) and place them into **\<ROOT_DIR\>/data/raw**.
 
