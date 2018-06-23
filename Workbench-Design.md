@@ -99,7 +99,35 @@ This class provides methods to retrieve a feature set, perform k-fold cross vali
     * **\<model_id\>_model.pkl**: pickled model
     * **\<model_id\>_submission.csv**: correctly formatted Kaggle submission data set
 
-For classification problems, all models will generate class probabilities for stacking purposes.  If the Kaggle competition requires a class label, the label should be determined in the createKaggleSubmission() method based on the predicted probabilities, i.e., select class label with the highest probability.
+Level 0 models training data are derived directly from the raw Kaggle training data.  Training data for Level 1 models are the predictions from Level 0 models.  Level 2 training data are derived from Level 1 predictions.  In general Level N training data are derived from Level N-1 predictions.  Training data from Level N models can also be augmented with attributes from the raw Kaggle training data.
+
+For a Kaggle competition the user must provide a Python module that contain these functions:
+* `calculateKaggleMetric()`: Used in K-fold CV processing to provide model performance data
+* `formatKaggleSubmission()`: Creates a correctly formatted Kaggle submission from a model's predicted output
+
+This user provided Python module is identified in the configuration file parameter `KAGGLE_CONTEST_FUNCTIONS:`
+
+For classification problems, training data for next level models are the predicted class probabilities.  If the Kaggle competition requires a class label, the label should be determined in the `formatKaggleSubmission()` function based on the predicted probabilities, i.e., select class label with the highest probability.  `formatKaggleSubmission()` is located in the user provided Python module specific to that Kaggle competition.
+
+For regression problems, training data for next level models are the predicted target variable.  If for modeling purposes, the predicted variable is a transformation, i.e., log(target), then the value used for submission can be computed in the `formatKaggleSubmission()` found in the user provided Python module for that contest.  Here is an example illustrating this concept:
+```
+def formatKaggleSubmission(predictions,model_id):
+    # predictions is dataframe containing test data set predictions created
+    # by the ModelTrainer()
+    # returns submission dataframe with correctly formatted submission data set
+    #
+    
+    # get parameters 
+    CONFIG = getConfigParameters()
+    
+    # generate Kaggle submission.  Since models were built to predict y_hat=log(target+1), 
+    # need to convert y_hat back into the desired value, i.e., exp(y_hat) - 1
+    submission = predictions[CONFIG['ID_VAR']]\
+        .join(predictions[model_id+'_0'].apply(lambda x: np.exp(x)-1))
+    submission.columns = CONFIG['KAGGLE_SUBMISSION_HEADERS']
+        
+    return submission
+```
 
 ### ModelPerformanceTracker
 This will record performance metrics from model training and store the data in a csv file **\<ROOT_DIR\>/results/model_performance_data.csv**.  This data set can be used for analyzing results of the modeling work. Data fields in model_performance_data.csv:
