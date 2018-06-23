@@ -10,6 +10,6 @@
 
 The approach taken in this work was influenced by [these talks and postings](https://github.com/jimthompson5802/model-stacking-workbench/wiki/References).
 
-This [page](https://github.com/jimthompson5802/model-stacking-workbench/wiki/Workbench-Design-Assumptions) delves into some of the technical details of the workbench.
+This [page](https://github.com/jimthompson5802/model-stacking-workbench/wiki/Workbench-Design) delves into some of the technical details of the workbench.
 
 ![](https://github.com/jimthompson5802/model-stacking-workbench/blob/master/reports/demonstration_report/model_stacking_architecture.png)
