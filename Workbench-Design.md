@@ -99,7 +99,7 @@ This class provides methods to retrieve a feature set, perform k-fold cross vali
     * **\<model_id\>_model.pkl**: pickled model
     * **\<model_id\>_submission.csv**: correctly formatted Kaggle submission data set
 
-Level 0 models training data are derived directly from the raw Kaggle training data.  Training data for Level 1 models are the predictions from Level 0 models.  Level 2 training data are derived from Level 1 predictions.  In general Level N training data are derived from Level N-1 predictions.  Training data from Level N models can also be augmented with attributes from the raw Kaggle training data.
+Level 0 models training data are derived directly from the raw Kaggle training data.  Training data for Level 1 models are the predictions from Level 0 models.  Level 2 training data are derived from Level 1 predictions.  In general Level N training data are derived from Level N-1 predictions.  Training data for Level N models can also be augmented with attributes from the raw Kaggle training data.
 
 For a Kaggle competition the user must provide a Python module that contain these functions:
 * `calculateKaggleMetric()`: Used in K-fold CV processing to provide model performance data
