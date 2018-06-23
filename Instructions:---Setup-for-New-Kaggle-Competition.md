@@ -1,6 +1,6 @@
 ### Adapt the workbench to another Kaggle competition.
 
-1. git clone this repo.  For discussion purposes, we will assume this will result in the following directory structure: **/home/userid/model-stacking-workbench**.  Your specific location will differ.  In the workbench documentation this is referred to as ROOT_DIR.  We will use \<ROOT_DIR\> in the remainder of the instructions.
+1. Download [latest release of workbench](https://github.com/jimthompson5802/model-stacking-workbench/releases) or git clone this repo.  For discussion purposes, we will assume this will result in the following directory structure: **/home/userid/model-stacking-workbench**.  Your specific location will differ.  In the workbench documentation this is referred to as ROOT_DIR.  We will use \<ROOT_DIR\> in the remainder of the instructions.
 
 1. Edit **\<ROOT_DIR\>/config.yml**.  Ensure parameter `ROOT_DIR` is set to **\<ROOT_DIR\>**, i.e., 
 `ROOT_DIR: <ROOT_DIR>`  Adjust the [other parameters](https://github.com/jimthompson5802/model-stacking-workbench/wiki/Workbench-Design:---Configuration-File) as needed.
