@@ -1,3 +1,7 @@
+### Install model stacking workbench package
+pip install https://github.com/jimthompson5802/model-stacking-workbench/raw/master/dist/msw-0.3.0.tar.gz
+
+
 ### Adapt the workbench to another Kaggle competition.
 
 - [ ] Download [latest release of workbench](https://github.com/jimthompson5802/model-stacking-workbench/releases).  For discussion purposes, we will assume this will result in the following directory structure: **/home/userid/model-stacking-workbench**.  Your specific location will differ.  In the workbench documentation this is referred to as ROOT_DIR.  We will use \<ROOT_DIR\> in the remainder of the instructions.
