@@ -8,18 +8,10 @@ pip install https://github.com/jimthompson5802/model-stacking-workbench/raw/mast
 - [ ] Download [latest release of workbench](https://github.com/jimthompson5802/model-stacking-workbench/releases).  For discussion purposes, we will assume this will result in the following directory structure: **/home/userid/model-stacking-workbench**.  Your specific location will differ.  In the workbench documentation this is referred to as ROOT_DIR.  We will use \<ROOT_DIR\> in the remainder of the instructions.
 
 - [ ] Depending on the Kaggle competition objective, perform the following directory set-up.
-  * For a _classification_ contest:
-    * Delete **\<ROOT_DIR\>/reg_munge** sub-directory
-    * Delete **\<ROOT_DIR\>/reg_models** sub-directory
-    * Rename **\<ROOT_DIR\>/clf_munge** to **\<ROOT_DIR\>/munge**
-    *  Rename **\<ROOT_DIR\>/clf_models** to **\<ROOT_DIR\>/models**
-  * For a _regression_ contest:
-    * Delete **\<ROOT_DIR\>/clf_munge** sub-directory
-    * Delete **\<ROOT_DIR\>/clf_models** sub-directory
-    * Rename **\<ROOT_DIR\>/reg_munge** to **\<ROOT_DIR\>/munge**
-    *  Rename **\<ROOT_DIR\>/reg_models** to **\<ROOT_DIR\>/models**
+  * For a _classification_ contest:  Navigate to **\<ROOTDIR\>/samples/classification**
+  * For a _regression_ contest:  Navigate to **\<ROOTDIR\>/samples/regression**
 
-- [ ] Not all directories required to use the workbench are present in the git repo.  The user must create the following directories:  
+- [ ] Within the directory selected above , do the following:  
   * **\<ROOT_DIR\>/data** to hold training and test data feature sets and 
   * **\<ROOT_DIR\>/results** for model performance tracking.
 
