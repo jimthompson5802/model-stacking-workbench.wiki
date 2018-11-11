@@ -1,6 +1,7 @@
 ### Install model stacking workbench package
+```
 pip install https://github.com/jimthompson5802/model-stacking-workbench/raw/master/dist/msw-0.3.0.tar.gz
-
+```
 
 ### Adapt the workbench to another Kaggle competition.
 
